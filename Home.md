@@ -1,1 +1,2 @@
-Welcome to the task-management-system-clean-install wiki!
+* Welcome to the task-management-system wiki!
+* Please vistt this page for the Task Management System Documentation: [[Task Management System (Clean Install) Documentation]]
