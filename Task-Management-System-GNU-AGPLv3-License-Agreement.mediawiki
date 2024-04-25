@@ -1,23 +1,21 @@
 = License Agreement in A Nutshell =
 You must comply with the following permissions, conditions and limitations when using, managing, downloading, installing, setting up, distributing, deploying, or modifying the Task Management System as stated in the table below in accordance with the open-source GNU Affero General Public License Agreement. Failure to comply can result in legal action under U.K. law, international law, and local laws of your country where you are using this software.
 
-Permissions	Conditions	Limitations
-Commercial Use is Authorised	You Must Disclose the Original Source	Liability – We cannot be held liable for any damage or data loss caused by modifications.
-Distribution is Authorised	You Must Include License and Copyright Notice	Warranty – Modified code is not covered by warranty.
-Modification is Authorised	Network use is Distribution	
-Patent Use is Authorised	You Must Use the Same License	
-Private Use is Authorised	You Must State Changes (Choose an open source license, 2007)
 
 {| class="wikitable"
 |+ Caption text
 |-
-! Header text !! Header text !! Header text
+! Permissions !! Conditions !! Limitations
 |-
-| Example || Example || Example
+| Commercial Use is Authorised || You Must Disclose the Original Source || Liability – We cannot be held liable for any damage or data loss caused by modifications.
 |-
-| Example || Example || Example
+| Distribution is Authorised || You Must Include License and Copyright Notice || Warranty – Modified code is not covered by warranty.
 |-
-| Example || Example || Example
+| Modification is Authorised || Network use is Distribution || 
+|-
+| Patent Use is Authorised || You Must Use the Same License || 
+|-
+| Private Use is Authorised || You Must State Changes (Choose an open source license, 2007) || 
 |}
 
 = GNU AFFERO GENERAL PUBLIC LICENSE =
