@@ -3,7 +3,7 @@ You must comply with the following permissions, conditions and limitations when 
 
 
 {| class="wikitable"
-|+ Caption text
+|+ Comparison Table
 |-
 ! Permissions !! Conditions !! Limitations
 |-
