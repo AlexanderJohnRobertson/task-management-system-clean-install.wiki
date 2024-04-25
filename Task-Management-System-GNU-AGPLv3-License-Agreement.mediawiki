@@ -8,6 +8,17 @@ Modification is Authorised	Network use is Distribution
 Patent Use is Authorised	You Must Use the Same License	
 Private Use is Authorised	You Must State Changes (Choose an open source license, 2007)
 
+{| class="wikitable"
+|+ Caption text
+|-
+! Header text !! Header text !! Header text
+|-
+| Example || Example || Example
+|-
+| Example || Example || Example
+|-
+| Example || Example || Example
+|}
 
 = GNU AFFERO GENERAL PUBLIC LICENSE =
 Version 3, 19 November 2007
